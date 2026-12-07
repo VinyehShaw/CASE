@@ -19,6 +19,10 @@
   <a href="https://hub.docker.com/r/vinyeh/case"><img src="https://img.shields.io/badge/Docker-Env-2496ED.svg?logo=docker&logoColor=white" alt="Docker"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Hg2Kr7cyGoY"><img src="assets/intro_video.jpg" width="820" alt="Watch the 5-minute introduction to CASE on YouTube"></a>
+</p>
+
 CASE trains a compact vision–language policy (Qwen3-VL-8B) to answer longitudinal
 clinical questions by **gathering evidence itself**: it decides which visit, organ,
 MRI sequence, slice and specialist tool to inspect before answering. Training is
