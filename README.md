@@ -1,6 +1,6 @@
-<h1 align="center">From Given to Gathered Evidence: Agentic Learning for Longitudinal Medical Reasoning</h1>
-
-<h3 align="center"><img src="assets/logo_512.png" height="28" style="vertical-align:middle" alt="logo"> CASE — <b>C</b>linical <b>A</b>gents for <b>S</b>eeking <b>E</b>vidence</h3>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Hg2Kr7cyGoY"><img src="assets/intro_video.jpg" width="820" alt="Watch the 5-minute introduction to CASE on YouTube"></a>
+</p>
 
 <!--
 <p align="center">
@@ -17,10 +17,6 @@
   <a href="https://huggingface.co/datasets/CASE-Bench/CASE_CondaEnv_Tar"><img src="https://img.shields.io/badge/-Env-ffd21e.svg" alt="Conda env"></a>
   <a href="https://huggingface.co/datasets/CASE-Bench/CASE-Agent-Traj-And-Bench-Partial"><img src="https://img.shields.io/badge/-Data-ffd21e.svg" alt="Dataset"></a>
   <a href="https://hub.docker.com/r/vinyeh/case"><img src="https://img.shields.io/badge/Docker-Env-2496ED.svg?logo=docker&logoColor=white" alt="Docker"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=Hg2Kr7cyGoY"><img src="assets/intro_video.jpg" width="820" alt="Watch the 5-minute introduction to CASE on YouTube"></a>
 </p>
 
 CASE trains a compact vision–language policy (Qwen3-VL-8B) to answer longitudinal
